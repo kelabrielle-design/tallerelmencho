@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO On-Page Profesional -->
+    <title>Taller El Mencho | Información y Revisión Automotriz en Curumaní</title>
+    <meta name="description" content="Aprende sobre el estado real de tu vehículo. Taller El Mencho ofrece revisiones informativas y educación en mecánica preventiva en Curumaní, Colombia.">
+    <meta name="keywords" content="taller mecánico Curumaní, revisión automotriz informativa, mantenimiento preventivo, Gladys Maria Silva Oliveros, Taller El Mencho">
+    <meta name="author" content="Gladys Maria Silva Oliveros">
+    <meta name="robots" content="index, follow">
+    
+    <!-- SEO Técnico: Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "Taller El Mencho",
+      "description": "Centro de información, diagnóstico visual y educación sobre mantenimiento automotriz preventivo.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cl. 8 # 21-22",
+        "addressLocality": "Curumaní",
+        "addressCountry": "CO"
+      },
+      "telephone": "+573116756473",
+      "email": "kelabrielle@gmail.com",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Gladys Maria Silva Oliveros"
+      }
+    }
+    </script>
+
+    <!-- Fuentes Optimizadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Variables de Diseño Industrial */
+        :root {
+            --dark-asphalt: #1a1c20;
+            --steel-gray: #333740;
+            --light-gray: #f4f5f7;
+            --mechanical-orange: #ff5722;
+            --white: #ffffff;
+            --text-main: #2d3136;
+            --font-title: 'Chakra Petch', sans-serif;
+            --font-text: 'Open Sans', sans-serif;
+            --radius-md: 8px;
+            --transition: all 0.3s ease;
+        }
+
+        /* Reseteo y Base */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: var(--font-text); color: var(--text-main); background-color: var(--light-gray); line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Contenedores Universales */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 5%; }
+        .section-padding { padding: 5rem 0; }
+        
+        /* Botones */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2rem;
+            font-family: var(--font-title);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            border: none;
+            transition: var(--transition);
+        }
+        .btn-primary {
+            background-color: var(--mechanical-orange);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(255, 87, 34, 0.3);
+        }
+        .btn-primary:hover {
+            background-color: #e64a19;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 87, 34, 0.4);
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: var(--dark-asphalt);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        .brand {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .brand span { color: var(--mechanical-orange); }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { font-weight: 600; font-size: 0.9rem; transition: var(--transition); }
+        .nav-links a:hover { color: var(--mechanical-orange); }
+        .mobile-menu-btn { display: none; background: none; border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--dark-asphalt) 0%, var(--steel-gray) 100%);
+            color: var(--white);
+            padding: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            right: -10%;
+            bottom: -20%;
+            width: 50%;
+            height: 100%;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.03) 10px, rgba(255,255,255,0.03) 20px);
+            transform: skewX(-15deg);
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(255, 87, 34, 0.1);
+            color: var(--mechanical-orange);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 87, 34, 0.3);
+        }
+        .hero h1 {
+            font-family: var(--font-title);
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: #b0b3b8;
+            margin-bottom: 2.5rem;
+        }
+        .hero-visual {
+            background: var(--steel-gray);
+            height: 400px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 5px solid var(--mechanical-orange);
+            position: relative;
+        }
+        .hero-visual::before {
+            content: 'Espacio Ilustrativo: Diagrama de Motor';
+            color: #6c757d;
+            font-family: var(--font-title);
+        }
+
+        /* Beneficios Estructurales */
+        .section-header { text-align: center; margin-bottom: 4rem; }
+        .section-header h2 { font-family: var(--font-title); font-size: 2.5rem; color: var(--dark-asphalt); margin-bottom: 1rem; }
+        .section-header p { max-width: 600px; margin: 0 auto; color: #555; }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .benefit-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius-md);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            border-top: 4px solid var(--steel-gray);
+            transition: var(--transition);
+        }
+        .benefit-card:hover { transform: translateY(-5px); border-top-color: var(--mechanical-orange); }
+        .b-icon { font-size: 2rem; color: var(--mechanical-orange); margin-bottom: 1rem; }
+        .benefit-card h3 { font-family: var(--font-title); font-size: 1.3rem; margin-bottom: 1rem; }
+
+        /* Propuesta Informativa */
+        .info-services { background-color: var(--white); }
+        .service-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-bottom: 4rem; }
+        .service-row:last-child { margin-bottom: 0; }
+        .service-row.reverse { direction: rtl; }
+        .service-row.reverse > * { direction: ltr; }
+        .service-content h3 { font-family: var(--font-title); font-size: 2rem; color: var(--dark-asphalt); margin-bottom: 1rem; }
+        .service-list { margin-top: 1.5rem; }
+        .service-list li { margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative; }
+        .service-list li::before { content: '⚙'; position: absolute; left: 0; color: var(--mechanical-orange); font-size: 0.9rem; }
+        .service-visual-box {
+            aspect-ratio: 4/3; background: var(--light-gray); border-radius: var(--radius-md);
+            display: flex; align-items: center; justify-content: center; color: #999;
+        }
+
+        /* Prueba Social (Objetiva) */
+        .methodology {
+            background-color: var(--dark-asphalt);
+            color: var(--white);
+            text-align: center;
+            border-top: 5px solid var(--mechanical-orange);
+        }
+        .methodology h2 { font-family: var(--font-title); font-size: 2.2rem; margin-bottom: 3rem; }
+        .stats-wrap { display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; }
+        .stat-box .number { font-family: var(--font-title); font-size: 3rem; font-weight: 700; color: var(--mechanical-orange); }
+        .stat-box .label { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: #aaa; margin-top: 0.5rem; }
+
+        /* Contacto y Transparencia */
+        .contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; }
+        .transparency-data { background: var(--white); padding: 3rem; border-radius: var(--radius-md); box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        .transparency-data h3 { font-family: var(--font-title); font-size: 1.8rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--light-gray); padding-bottom: 1rem; }
+        .data-item { margin-bottom: 1.5rem; }
+        .data-item strong { display: block; font-size: 0.85rem; color: #777; text-transform: uppercase; margin-bottom: 0.3rem; }
+        .data-item p { font-size: 1.1rem; color: var(--dark-asphalt); font-weight: 600; }
+        .disclaimer { margin-top: 2rem; padding: 1rem; background: #fff3e0; border-left: 4px solid var(--mechanical-orange); font-size: 0.85rem; color: #555; }
+        
+        .form-container { background: var(--steel-gray); padding: 3rem; border-radius: var(--radius-md); color: var(--white); }
+        .form-container h3 { font-family: var(--font-title); font-size: 1.8rem; margin-bottom: 2rem; }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-label { display: block; margin-bottom: 0.5rem; font-size: 0.9rem; color: #ddd; }
+        .form-input, .form-select {
+            width: 100%; padding: 1rem; border: 1px solid #555; border-radius: 4px;
+            background: var(--dark-asphalt); color: var(--white); font-family: var(--font-text);
+        }
+        .form-input:focus, .form-select:focus { outline: none; border-color: var(--mechanical-orange); }
+        .btn-submit { width: 100%; margin-top: 1rem; }
+        .privacy-hint { font-size: 0.75rem; color: #999; margin-top: 1rem; text-align: center; }
+        .success-msg { display: none; background: rgba(76, 175, 80, 0.1); border: 1px solid #4CAF50; color: #4CAF50; padding: 1rem; margin-top: 1.5rem; border-radius: 4px; text-align: center; }
+
+        /* Footer */
+        footer { background: #111; color: #888; padding: 3rem 0; font-size: 0.9rem; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; border-bottom: 1px solid #333; padding-bottom: 2rem; margin-bottom: 2rem; }
+        .footer-brand { font-family: var(--font-title); font-size: 1.5rem; color: var(--white); margin-bottom: 1rem; }
+        .footer-brand span { color: var(--mechanical-orange); }
+        .legal-menu li { margin-bottom: 0.5rem; }
+        .legal-menu a { transition: color 0.3s; }
+        .legal-menu a:hover { color: var(--white); }
+        .footer-bottom { text-align: center; font-size: 0.8rem; }
+
+        /* Media Queries */
+        @media (max-width: 992px) {
+            .hero-grid, .service-row, .contact-layout { grid-template-columns: 1fr; }
+            .service-row.reverse { direction: ltr; }
+            .hero-visual { height: 300px; }
+            .hero h1 { font-size: 2.8rem; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; flex-direction: column; position: absolute; top: 70px; left: 0; right: 0; background: var(--dark-asphalt); padding: 2rem; text-align: center; }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            .footer-grid { grid-template-columns: 1fr; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="brand">TALLER<span>ELMENCHO</span></div>
+            <button class="mobile-menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+            <nav class="nav-links" id="navMenu">
+                <a href="#educacion">Enfoque Educativo</a>
+                <a href="#revision">Fases de Revisión</a>
+                <a href="#contacto">Solicitar Análisis</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="hero-tag">Orientación Automotriz Transparente</span>
+                <h1>Conoce el estado real de tu vehículo sin secretos</h1>
+                <p>En Curumaní, te brindamos información clara, diagnósticos visuales explicados paso a paso y educación sobre mecánica preventiva. Toma el control del mantenimiento de tu automóvil.</p>
+                <a href="#contacto" class="btn btn-primary">Agendar Revisión Informativa</a>
+            </div>
+            <div class="hero-visual" aria-label="Ilustración esquemática de un motor de combustión"></div>
+        </div>
+    </section>
+
+    <!-- Beneficios Educativos -->
+    <section id="educacion" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Por qué entender tu vehículo?</h2>
+                <p>La prevención inteligente comienza con el conocimiento. Nuestra labor es traducir la complejidad mecánica en información útil para el conductor diario.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="b-icon">🔍</div>
+                    <h3>Inspección Consciente</h3>
+                    <p>Aprende a identificar las alertas tempranas de desgaste en correas, mangueras y niveles de líquidos antes de que se conviertan en fallas severas en carretera.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="b-icon">🛡️</div>
+                    <h3>Seguridad Estructural</h3>
+                    <p>Comprende cómo los sistemas de suspensión y frenado interactúan. Te explicamos los límites de tolerancia para que sepas cuándo es el momento exacto de un reemplazo.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="b-icon">📊</div>
+                    <h3>Lectura de Testigos</h3>
+                    <p>Desmitificamos el panel de instrumentos. Te enseñamos qué significa cada luz de advertencia (Check Engine, ABS, Aceite) y qué acción inmediata requiere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Valor (Servicios Informativos) -->
+    <section id="revision" class="section-padding info-services">
+        <div class="container">
+            <div class="service-row">
+                <div class="service-content">
+                    <h3>Auditoría de Fluidos y Filtración</h3>
+                    <p>Realizamos una revisión guiada contigo presente. Explicamos la función vital de cada fluido y cómo su degradación afecta la termodinámica del motor.</p>
+                    <ul class="service-list">
+                        <li>Análisis de viscosidad y color del aceite de motor.</li>
+                        <li>Verificación del punto de ebullición del líquido de frenos.</li>
+                        <li>Estado de saturación de filtros de cabina y aire.</li>
+                    </ul>
+                </div>
+                <div class="service-visual-box">[Esquema: Circuito de Fluidos del Motor]</div>
+            </div>
+
+            <div class="service-row reverse">
+                <div class="service-content">
+                    <h3>Evaluación Periférica y Rodamiento</h3>
+                    <p>Un análisis estrictamente observacional y de medición para determinar el desgaste asimétrico de componentes en contacto constante con el pavimento.</p>
+                    <ul class="service-list">
+                        <li>Medición de profundidad de banda de rodadura en neumáticos.</li>
+                        <li>Inspección visual de pastillas y discos de freno.</li>
+                        <li>Revisión de bujes y terminales de dirección.</li>
+                    </ul>
+                </div>
+                <div class="service-visual-box">[Gráfico: Puntos de desgaste en el tren delantero]</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología (Prueba Social) -->
+    <section class="section-padding methodology">
+        <div class="container">
+            <h2>Nuestra Filosofía de Transparencia</h2>
+            <div class="stats-wrap">
+                <div class="stat-box">
+                    <div class="number">100%</div>
+                    <div class="label">Diagnósticos Explicados</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">Cero</div>
+                    <div class="label">Intervenciones sin Consulta</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">Total</div>
+                    <div class="label">Enfoque Educativo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto y Datos Fiscales -->
+    <section id="contacto" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Inicia el Diagnóstico de tu Vehículo</h2>
+                <p>Completa el formulario y nos contactaremos para agendar tu sesión de revisión informativa en Curumaní.</p>
+            </div>
+            
+            <div class="contact-layout">
+                <!-- Información Comercial -->
+                <div class="transparency-data">
+                    <h3>Datos Oficiales de Atención</h3>
+                    
+                    <div class="data-item">
+                        <strong>Representante / Propietaria</strong>
+                        <p>Gladys Maria Silva Oliveros</p>
+                    </div>
+                    <div class="data-item">
+                        <strong>Ubicación Física</strong>
+                        <p>Cl. 8 # 21-22<br>Curumaní, Colombia</p>
+                    </div>
+                    <div class="data-item">
+                        <strong>Horario de Operación</strong>
+                        <p>Todos los días de la semana<br>8:00 am - 5:00 pm</p>
+                    </div>
+                    <div class="data-item">
+                        <strong>Vías de Comunicación</strong>
+                        <p>Tel: 3116756473<br>Email: kelabrielle@gmail.com</p>
+                    </div>
+
+                    <div class="disclaimer">
+                        <strong>Aviso Importante:</strong> Taller El Mencho ofrece servicios informativos de revisión visual y mantenimiento preventivo estandarizado. No expedimos certificados de revisión técnico-mecánica obligatoria estatal.
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="form-container">
+                    <h3>Agendar Revisión</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="nombre">Nombre del Conductor</label>
+                            <input type="text" id="nombre" class="form-input" required placeholder="Ej. Carlos Mendoza">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="telefono">Teléfono de Contacto</label>
+                            <input type="tel" id="telefono" class="form-input" required placeholder="Número para coordinar cita">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="vehiculo">Marca y Modelo del Vehículo</label>
+                            <input type="text" id="vehiculo" class="form-input" required placeholder="Ej. Chevrolet Spark 2018">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="interes">Área de interés principal</label>
+                            <select id="interes" class="form-select" required>
+                                <option value="" disabled selected>Selecciona una opción...</option>
+                                <option value="fluidos">Revisión general de fluidos y filtros</option>
+                                <option value="frenos">Inspección visual de frenos</option>
+                                <option value="tablero">Explicación de testigos del tablero</option>
+                                <option value="general">Auditoría preventiva completa</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">Agendar Revisión Informativa</button>
+                        <p class="privacy-hint">Al enviar, aceptas el tratamiento de datos según nuestra <a href="politica-de-privacidad.html" style="color:var(--mechanical-orange); text-decoration:underline;">Política de Privacidad</a>.</p>
+                        
+                        <div class="success-msg" id="successMsg">
+                            ¡Solicitud recibida! Gladys o un miembro del equipo se comunicará pronto para confirmar el horario.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">TALLER<span>ELMENCHO</span></div>
+                    <p style="margin-top: 1rem; max-width: 400px;">Centro de diagnóstico preventivo e información automotriz integral en Curumaní, dirigido a la seguridad del conductor.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--white); margin-bottom: 1rem; font-family: var(--font-title);">Legal y Transparencia</h4>
+                    <ul class="legal-menu">
+                        <li><a href="politica-de-privacidad.html">Política de Privacidad</a></li>
+                        <li><a href="terminos-y-condiciones.html">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Operado por Gladys Maria Silva Oliveros. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts de Interacción Local (Rápidos y sin librerías externas) -->
+    <script>
+        // Set Year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const navMenu = document.getElementById('navMenu');
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Form Submit Simulation
+        const form = document.getElementById('contactForm');
+        const submitBtn = form.querySelector('.btn-submit');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // UX Carga
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Procesando...';
+            submitBtn.style.opacity = '0.7';
+            submitBtn.disabled = true;
+
+            // Simular petición
+            setTimeout(() => {
+                form.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.style.opacity = '1';
+                submitBtn.disabled = false;
+                successMsg.style.display = 'block';
+                
+                setTimeout(() => {
+                    successMsg.style.display = 'none';
+                }, 5000);
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
